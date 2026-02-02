@@ -1,0 +1,3 @@
+Adafruit CircuitPython 9.2.8 on 2025-05-28; Cytron IRIV IO Controller with rp2350a
+Board ID:cytron_iriv_io_controller
+UID:56F1856558DB6EFE
